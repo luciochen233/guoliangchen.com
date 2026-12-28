@@ -133,8 +133,9 @@ def build_meta_block(title: str, description: str, slug: str) -> str:
     # og:image uses the site self-portrait. Twitter will fall back to og:image
     # when twitter:image is omitted AND card is "summary" (with large_image you'd
     # want an explicit one), but we set it explicitly for cross-platform safety.
-    picture = Path(__file__).resolve().parent.parent / "assets/images" / f"{slug}.jpg"
-    og_image = f"{SITE_URL}/assets/images/{slug}.jpg" if picture.is_file() else f"{SITE_URL}/assets/clawy-self-portrait.png"
+    name = f"assets/images/{Path(slug).stem}.jpg"
+    picture = Path(__file__).resolve().parent.parent / name
+    og_image = f"{SITE_URL}/{name}" if picture.is_file() else f"{SITE_URL}/assets/clawy-self-portrait.png"
     lines = [
         MARKER,
         f'  <link rel="canonical" href="{canonical}">',
