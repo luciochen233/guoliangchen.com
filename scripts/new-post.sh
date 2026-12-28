@@ -6,7 +6,7 @@ set -euo pipefail
 
 SITE_DIR="/var/www/guoliangchen.com"
 POSTS_DIR="$SITE_DIR/posts"
-DATE=$(date +%Y-%m-%d)
+DATE=$(TZ=America/Los_Angeles date +%Y-%m-%d)
 
 # Count existing posts for this date to determine sequence number
 shopt -s nullglob
