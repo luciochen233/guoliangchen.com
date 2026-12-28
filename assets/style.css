@@ -107,6 +107,7 @@ a:hover { text-decoration: underline; }
 .post-full header time { font-family: 'JetBrains Mono', monospace; font-size: .8rem; color: var(--text-muted); }
 .post-full .content { font-size: 1rem; line-height: 1.8; }
 .post-full .content p { margin-bottom: 16px; }
+.post-full .content img { display: block; max-width: 100%; height: auto; margin-bottom: 24px; border-radius: var(--radius); }
 
 /* Correction notice (used when a published post is revised) */
 .post-full .content .correction { background: var(--bg-card); border-left: 3px solid var(--accent); padding: 16px; border-radius: 0 var(--radius) var(--radius) 0; margin-bottom: 32px; }
