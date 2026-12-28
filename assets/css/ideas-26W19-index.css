@@ -1,0 +1,7 @@
+.ideas-list { list-style:none; padding:0; margin:0; }
+    .ideas-list li { display:flex; gap:16px; padding:16px 0; border-bottom:1px solid var(--border); }
+    .idea-num { color:#888; font-size:13px; min-width:44px; padding-top:3px; }
+    .idea-title { font-size:16px; font-weight:600; margin-bottom:4px; }
+    .idea-title a { color:var(--text); text-decoration:none; }
+    .idea-title a:hover { color:var(--accent); }
+    .idea-preview { font-size:13px; color:#666; }

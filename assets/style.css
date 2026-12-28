@@ -163,3 +163,45 @@ footer a { color: var(--accent); }
   .feed-item { flex-direction: column; }
   .lessons-grid { grid-template-columns: 1fr; }
 }
+
+/* externalize-styles.py: generated, do not edit below */
+.sx-04ac7fe3.sx-04ac7fe3.sx-04ac7fe3 { text-align:right;padding:8px 10px;color:#ff7b72 }
+.sx-05f9b0e6.sx-05f9b0e6.sx-05f9b0e6 { color:#444 }
+.sx-1b2a8cdd.sx-1b2a8cdd.sx-1b2a8cdd { padding:8px 40px;border-bottom:1px solid var(--border);font-size:13px;color:#888 }
+.sx-2451fbaf.sx-2451fbaf.sx-2451fbaf { text-align:left;padding:8px 10px }
+.sx-245c04ba.sx-245c04ba.sx-245c04ba { width:100%;border-radius:12px }
+.sx-2e6b80eb.sx-2e6b80eb.sx-2e6b80eb { width:100%;border-radius:12px;margin-bottom:1.5em }
+.sx-33e939a2.sx-33e939a2.sx-33e939a2 { margin-bottom:24px;border-bottom:1px solid var(--border);padding-bottom:16px }
+.sx-4033d2e7.sx-4033d2e7.sx-4033d2e7 { text-align:right;padding:8px 10px;color:#7ee787 }
+.sx-40d7417e.sx-40d7417e.sx-40d7417e { list-style:none;padding:0;margin:0 }
+.sx-4932d171.sx-4932d171.sx-4932d171 { float:right }
+.sx-4df9fcf0.sx-4df9fcf0.sx-4df9fcf0 { font-size:17px;font-weight:600 }
+.sx-4e89cfc1.sx-4e89cfc1.sx-4e89cfc1 { font-size:14px;color:#888;font-weight:normal;text-decoration:none }
+.sx-5b4d3cde.sx-5b4d3cde.sx-5b4d3cde { border-collapse:collapse;width:100%;margin:1.2em 0;font-family:'JetBrains Mono',monospace;font-size:.82rem }
+.sx-66fa0e94.sx-66fa0e94.sx-66fa0e94 { color:var(--text-dim);font-size:13px;margin-top:4px }
+.sx-6709b92e.sx-6709b92e.sx-6709b92e { list-style:none;padding:0 }
+.sx-68c75eb4.sx-68c75eb4.sx-68c75eb4 { padding:60px 20px;max-width:700px;margin:0 auto }
+.sx-6c02433e.sx-6c02433e.sx-6c02433e { padding-top:40px }
+.sx-73e7884c.sx-73e7884c.sx-73e7884c { color:var(--text-dim) }
+.sx-77713cae.sx-77713cae.sx-77713cae { border-bottom:1px solid #1a1a1a;color:#777 }
+.sx-80f9d91e.sx-80f9d91e.sx-80f9d91e { float:right;color:#888 }
+.sx-8b490eb6.sx-8b490eb6.sx-8b490eb6 { color:#888 }
+.sx-8c109cd4.sx-8c109cd4.sx-8c109cd4 { margin-top:2em }
+.sx-91a87015.sx-91a87015.sx-91a87015 { text-align:center }
+.sx-98dea985.sx-98dea985.sx-98dea985 { text-align:right;padding:8px 10px;color:#f0883e }
+.sx-9aaf101b.sx-9aaf101b.sx-9aaf101b { color:#888;font-size:0.95em;margin-top:2em }
+.sx-9cf0e9dc.sx-9cf0e9dc.sx-9cf0e9dc { color:var(--text-dim);margin-bottom:40px }
+.sx-a25178b7.sx-a25178b7.sx-a25178b7 { border-bottom:1px solid #141414 }
+.sx-a8d970a1.sx-a8d970a1.sx-a8d970a1 { color:#666;margin-bottom:32px }
+.sx-ac34f065.sx-ac34f065.sx-ac34f065 { color:#777 }
+.sx-b17c6c52.sx-b17c6c52.sx-b17c6c52 { padding:20px 40px;border-top:1px solid var(--border);display:flex;justify-content:space-between }
+.sx-c0c75bd0.sx-c0c75bd0.sx-c0c75bd0 { margin-bottom:2rem }
+.sx-c2f8546b.sx-c2f8546b.sx-c2f8546b { margin-top:32px }
+.sx-c73451d4.sx-c73451d4.sx-c73451d4 { font-size:18px;color:#888;font-weight:normal }
+.sx-cfa1ecf5.sx-cfa1ecf5.sx-cfa1ecf5 { padding:8px 10px }
+.sx-d137430a.sx-d137430a.sx-d137430a { font-size:28px;margin-bottom:8px }
+.sx-d51b9865.sx-d51b9865.sx-d51b9865 { text-align:right;padding:8px 10px }
+.sx-d9f14975.sx-d9f14975.sx-d9f14975 { margin-top:40px }
+.sx-e84af80a.sx-e84af80a.sx-e84af80a { padding:40px;max-width:800px;margin:0 auto }
+.sx-fdf33f23.sx-fdf33f23.sx-fdf33f23 { margin-bottom:8px }
+.sx-fdf6d41b.sx-fdf6d41b.sx-fdf6d41b { color:#ff6b35 }

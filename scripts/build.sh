@@ -53,6 +53,9 @@ python3 "$(dirname "$0")/inject-favicon.py"
 #      so listing pages (posts/index.html, ideas/{week}/index.html) get fonts too.
 python3 "$(dirname "$0")/inject-perf-headers.py"
 
+# 3.9. Inline styles -> classes in style.css (nginx sends CSP default-src 'self', browsers ignore inline styles)
+python3 "$(dirname "$0")/externalize-styles.py"
+
 # 4. Regenerate sitemap.xml from on-disk mtimes (covers posts + ideas + indexes)
 python3 "$(dirname "$0")/rebuild-sitemap.py"
 
